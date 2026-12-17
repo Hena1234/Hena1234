@@ -1,6 +1,6 @@
 ### Hi, I'm Hena 👋
 
-QA Engineer based in Toronto with 2.5 years of QA experience, currently learning test automation.
+QA Engineer with 2.5 years of QA experience, currently learning test automation.
 
 **Domains**
 
