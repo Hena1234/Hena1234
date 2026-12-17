@@ -1,10 +1,17 @@
-### Hi there👋, I'm Hena Park who is a recent graduate with a passion for becoming a Web developer and creating innovative and user-friendly web experiences.
+### Hi, I'm Hena 👋
 
+QA Engineer based in Toronto with 2.5 years of QA experience, currently learning test automation.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hena1234&layout=compact"><br><br>
+**Domains**
 
+- **Retail / E-commerce:** membership, login, loyalty points, AI chatbot (web/app, API)
+- **SaaS / Design tool:** AI Assistant, Figma plugin (desktop/web)
+- **EdTech:** math & English learning app (mobile, Android tablet)
 
-- 🎓 College student study computer programming
-- 😄 Pronouns: she/her
-- ❤️ I enjoy designing and coding in my free time, and I also love climbing.
-- 📧 Email: hyeonpark84@gmail.com / dram0709567@gmail.com
+**Tools:** Jira, TestRail, Notion, Figma
+
+**Learning:** Playwright, TypeScript, Postman
+
+**Project**
+
+- [playwright-portfolio](https://github.com/Hena1234/playwright-portfolio): 46 test cases designed for a demo store, 18 automated with Playwright and TypeScript
